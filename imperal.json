@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "metricstream-connector",
   "version": "0.1.0",
   "name": "MetricStream",
@@ -51,17 +51,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -132,8 +127,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connection_id",
           "label",
           "base_url"
@@ -174,17 +167,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -251,8 +239,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "deleted",
           "connection_id"
         ],
@@ -283,17 +269,12 @@
           "MetricStreamConnection": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -364,8 +345,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "connection_id",
               "label",
               "base_url"
@@ -377,17 +356,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -453,8 +427,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connections"
         ],
         "title": "ConnectionList",
@@ -491,17 +463,12 @@
           "MetricStreamRisk": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -573,8 +540,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "risk_id",
               "name"
             ],
@@ -585,17 +550,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -661,8 +621,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "risks"
         ],
         "title": "RiskList",
@@ -705,17 +663,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -787,8 +740,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "risk_id",
           "name"
         ],
@@ -832,15 +783,9 @@
           "MetricStreamIssue": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -908,7 +853,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "issue_id"
             ],
@@ -919,17 +863,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -995,8 +934,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "issues"
         ],
         "title": "IssueList",
@@ -1039,15 +976,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1115,7 +1046,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "issue_id"
         ],
@@ -1179,15 +1109,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1255,7 +1179,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "issue_id"
         ],
@@ -1313,15 +1236,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1389,7 +1306,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "issue_id"
         ],
@@ -1427,17 +1343,12 @@
           "MetricStreamControl": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1509,8 +1420,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "control_id",
               "name"
             ],
@@ -1521,17 +1430,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1597,8 +1501,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "controls"
         ],
         "title": "ControlList",
@@ -1641,17 +1543,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1723,8 +1620,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "control_id",
           "name"
         ],
@@ -1762,17 +1657,12 @@
           "MetricStreamAssessment": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1832,8 +1722,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "assessment_id",
               "name"
             ],
@@ -1844,17 +1732,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1920,8 +1803,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "assessments"
         ],
         "title": "AssessmentList",
@@ -1964,17 +1845,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2034,8 +1910,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "assessment_id",
           "name"
         ],
@@ -2071,17 +1945,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2168,8 +2037,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "open_issues_critical",
           "open_issues_high",
           "open_issues_other",
@@ -2192,7 +2059,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 746,
+  "icon_size_bytes": 3325,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -2211,22 +2078,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "metricstream_sidebar",
       "slot": "left",
       "title": "MetricStream",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_connect_help",
@@ -2235,7 +2095,9 @@
       "tree": {},
       "icon": "HelpCircle",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_overview",
@@ -2244,7 +2106,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_risks",
@@ -2253,7 +2117,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_issues",
@@ -2262,7 +2128,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_controls",
@@ -2271,7 +2139,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_assessments",
@@ -2280,7 +2150,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "metricstream_settings",
@@ -2289,7 +2161,9 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
